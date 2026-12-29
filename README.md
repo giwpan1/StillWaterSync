@@ -22,7 +22,7 @@ Sync is one way, from phone to wallpaper, so Samsung Health is always the source
 
 - Wallpaper Engine with "Still - Minimal Wallpaper for Your Focus" subscribed on Steam Workshop
 - [Node.js](https://nodejs.org) on your PC, to run the patch
-- An Android phone with Samsung Health
+- An phone running Android 10+ with Samsung Health
 - Phone and PC on the same Wi-Fi network
 
 ## Setup
