@@ -77,7 +77,7 @@ Traffic is plain HTTP, so use this only on a network you trust. Don't share your
 
 ## Build from source
 
-1. Download the [Samsung Health Data SDK](https://developer.samsung.com/health/data) and put its `.aar` file in `app/libs`.
+1. Download the [Samsung Health Data SDK](https://developer.samsung.com/health/data), create an `app/libs` folder and put the `.aar` file in it.
 2. Open the repo folder in Android Studio and let it sync.
 3. Choose **Build > Build APK(s)**.
 
