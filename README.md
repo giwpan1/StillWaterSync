@@ -81,7 +81,7 @@ The phone follows the wallpaper's interval, active hours, goal and snooze, so th
 
 ## Playback buttons (optional)
 
-Still's previous, play/pause and next buttons need a small helper on your PC, and the Steam Workshop no longer ships script files. `helper/still-media.ps1` is an unofficial replacement, not the wallpaper author's script.
+Still's previous, play/pause, and next buttons need a small helper on your PC, and the Steam Workshop no longer ships script files. `helper/still-media.ps1` is an unofficial replacement, not created by the wallpaper author.
 
 Download it, then run:
 
@@ -89,7 +89,7 @@ Download it, then run:
 powershell -ExecutionPolicy Bypass -File "$HOME\Downloads\still-media.ps1" -Install
 ```
 
-It starts at every sign-in and listens only on your own PC. Run the same line with `-Uninstall` to remove it. Antivirus software may flag a hidden script that starts at sign-in.
+It starts at every sign-in and listens only on your own PC. Run the same line with `-Uninstall` to remove it.
 
 ## Wallpaper updates
 
@@ -118,7 +118,7 @@ The app keeps the phone awake for up to 35 seconds after each request from the w
 
 ## Security
 
-Traffic is plain HTTP, so use this only on a network you trust. Don't share your patched `pills.js`: it contains your code and the original wallpaper's code. See [SECURITY.md](SECURITY.md).
+Traffic is plain HTTP, so use this only on a network you trust. Don't share your patched `pills.js`, as it contains your code and the original wallpaper's code. See [SECURITY.md](SECURITY.md).
 
 ## Build from source
 
@@ -126,7 +126,7 @@ Traffic is plain HTTP, so use this only on a network you trust. Don't share your
 2. Open the repo folder in Android Studio and let it sync.
 3. Choose **Build > Build APK(s)**.
 
-The SDK isn't included here, because it's Samsung's.
+The SDK isn't included here, because it belongs to Samsung.
 
 ## Credits and licensing
 
