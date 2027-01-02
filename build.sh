@@ -9,9 +9,10 @@ m=app/src/main; b=build-manual; L=$KOTLINC/lib
 rm -rf $b; mkdir -p $b/{sdk,gen,classes,dex}
 unzip -qo app/libs/*.aar classes.jar -d $b/sdk
 sed 's|<manifest |<manifest package="gr.still.water" |' $m/AndroidManifest.xml > $b/AndroidManifest.xml
+prop() { sed -n "s/^$1=//p" gradle.properties | tr -d '\r'; }
 aapt2 compile --dir $m/res -o $b/res.zip
 aapt2 link -o $b/base.apk -I "$ANDROID_JAR" --manifest $b/AndroidManifest.xml -A $m/assets \
-  --min-sdk-version 29 --target-sdk-version 34 --version-code 10 --version-name 2.3 --java $b/gen $b/res.zip
+  --min-sdk-version 29 --target-sdk-version 34 --version-code "$(prop VERSION_CODE)" --version-name "$(prop VERSION_NAME)" --java $b/gen $b/res.zip
 javac --release 17 -d $b/classes $(find $b/gen -name R.java)
 CP=$ANDROID_JAR:$b/sdk/classes.jar:$b/classes:$L/kotlinx-coroutines-core-jvm.jar:$L/parcelize-runtime.jar
 "$KOTLINC/bin/kotlinc" $m/java -cp $CP -jvm-target 17 -d $b/classes

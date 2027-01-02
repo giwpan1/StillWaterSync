@@ -12,8 +12,8 @@ android {
         applicationId = "gr.still.water"
         minSdk = 29
         targetSdk = 34
-        versionCode = 10
-        versionName = "2.3"
+        versionCode = providers.gradleProperty("VERSION_CODE").get().toInt()
+        versionName = providers.gradleProperty("VERSION_NAME").get()
     }
 
     compileOptions {

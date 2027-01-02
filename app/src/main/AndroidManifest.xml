@@ -7,6 +7,9 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
 
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
     <queries>
         <package android:name="com.sec.android.app.shealth" />
     </queries>
@@ -31,6 +34,8 @@
                 android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
                 android:value="Serves today's water total to a desktop on the local network" />
         </service>
+
+        <receiver android:name=".Snooze" android:exported="false" />
 
         <receiver android:name=".Boot" android:exported="false">
             <intent-filter>

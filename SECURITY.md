@@ -12,7 +12,7 @@ Include what you found, how to reproduce it, your app version and your Android /
 ## Known limitations
 
 - **No encryption.** The wallpaper and phone talk over plain HTTP on port 8787. Anyone who can watch your network traffic can read the code and water total.
-- **Short code.** Access is protected by a 6-digit code. After 10 wrong attempts, further requests are refused for up to a minute. This slows guessing but does not stop it, and it can also lock out your own wallpaper.
+- **Short code.** Access is protected by a 6-digit code. After 10 wrong attempts from one address, that address is refused for up to a minute. This slows guessing but does not stop it.
 - **All interfaces.** The app listens on every network interface of the phone, not only Wi-Fi.
 - **Any origin.** Responses allow requests from any web origin, so a web page that knows the address and code can read the total.
 
